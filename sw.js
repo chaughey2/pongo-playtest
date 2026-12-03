@@ -2,13 +2,13 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.2.2.3';
+const cacheName = prefix + '0.2.2.4';
 const home = new URL('index.html', scope).href;
 const assets = [
   'index.html',
   'pwa.js',
-  'audio/jingle.m4a',
-  'audio/loop.m4a',
+  'audio/jingle.wav',
+  'audio/loop.wav',
   'manifest.webmanifest',
   'icons/icon-192.png',
   'icons/icon-512.png',
@@ -42,9 +42,9 @@ self.addEventListener('fetch', event => {
   event.respondWith((async () => {
     const cache = await caches.open(cacheName);
     const cached=await cache.match(key);
-    if(cached && event.request.headers.has('range') && url.pathname.endsWith('.m4a')){
+    if(cached && event.request.headers.has('range') && url.pathname.endsWith('.wav')){
       const bytes=await cached.arrayBuffer(), m=/^bytes=(\d+)-(\d*)$/.exec(event.request.headers.get('range'));
-      if(m){const start=Number(m[1]),end=m[2]?Math.min(Number(m[2]),bytes.byteLength-1):bytes.byteLength-1;if(start<=end)return new Response(bytes.slice(start,end+1),{status:206,headers:{'Content-Type':'audio/mp4','Content-Range':`bytes ${start}-${end}/${bytes.byteLength}`,'Accept-Ranges':'bytes','Content-Length':String(end-start+1)}})}
+      if(m){const start=Number(m[1]),end=m[2]?Math.min(Number(m[2]),bytes.byteLength-1):bytes.byteLength-1;if(start<=end)return new Response(bytes.slice(start,end+1),{status:206,headers:{'Content-Type':'audio/wav','Content-Range':`bytes ${start}-${end}/${bytes.byteLength}`,'Accept-Ranges':'bytes','Content-Length':String(end-start+1)}})}
       return new Response(null,{status:416,headers:{'Content-Range':`bytes */${bytes.byteLength}`}});
     }
     return cached || fetch(event.request);
