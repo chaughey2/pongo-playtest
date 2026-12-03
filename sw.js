@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.2.1';
+const cacheName = prefix + '0.2.2';
 const home = new URL('index.html', scope).href;
 const assets = [
   'index.html',
