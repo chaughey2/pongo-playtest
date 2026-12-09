@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.2.2.10.4';
+const cacheName = prefix + '0.2.2.10.5';
 const home = new URL('index.html', scope).href;
 const assets = [
   'index.html',
@@ -13,7 +13,7 @@ const assets = [
   'audio/loop3.m4a',
   'audio/loop4.m4a',
   'audio/loop5.m4a',
-  'audio/loop6.m4a',
+  'audio/loop6.wav',
   'audio/loop7.m4a',
   'audio/victory.wav',
   'portraits/A.jpg',
