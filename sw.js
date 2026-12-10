@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha6';
+const cacheName = prefix + '0.3.0-alpha7';
 const home = new URL('index.html',
   'gang-art/pongo-boyz-working.webp', scope).href;
 const assets = [
