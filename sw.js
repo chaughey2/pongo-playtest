@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha16';
+const cacheName = prefix + '0.3.0-alpha17';
 const home = new URL('index.html', scope).href;
 const assets = [
   'index.html',
@@ -10,19 +10,18 @@ const assets = [
   'gang-art/T08-C13_Jerry.png',
   'gang-art/T08-B04_Randys_Rebelz.webp',
 
-  'gang-art/T08-B03_Black_Mag_Hustlers.png',
+  'gang-art/T08-B03_Black_Mag_Hustlers.webp',
   'gang-art/T08-C11_Chucky_Rocks.png',
   'gang-art/T08-C10_Cool_Mike.png',
   'gang-art/T08-C09_Sir_Inglish.png',
   'gang-art/pongo-boyz-working.webp',
   'gang-art/e3-working.webp',
-  'gang-art/rodog-prologue.png',
-  'gang-art/e3-prologue.png',
+  'gang-art/T08-B05_Eternal_Three.png',
   'gang-art/pongodhead-detail.png',
 
   'gang-art/T08-C01_TW.png',
   'gang-art/T08-C02_Chaughey2.png',
-  'gang-art/T08-C03_Ro-dog.png',
+  'gang-art/T08-C03_Ro-dog.webp',
   'gang-art/T08-C04_Randy.png',
   'gang-art/T08-C05_River.png',
   'gang-art/T08-C06_Kid.png',
