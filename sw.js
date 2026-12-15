@@ -2,10 +2,21 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha27';
+const cacheName = prefix + '0.3.0-alpha28';
 const home = new URL('index.html', scope).href;
 const assets = [
   'index.html',
+  'gang-art/Cardigang_logo.jpeg',
+  'gang-art/Bacon_Bros_logo.jpeg',
+  'gang-art/Belle.webp',
+  'gang-art/Wallace.webp',
+  'gang-art/Francis_1.webp',
+  'gang-art/Francis_2.webp',
+  'gang-art/Kevin.webp',
+  'gang-art/merino-store.webp',
+  'gang-art/pongo-precinct.webp',
+  'gang-art/chain-link.jpg',
+
   'gang-art/hustlers-graffiti.svg',
   'gang-art/rebelz-overpass-haze.webp',
   'gang-art/T08-C12_Larry.webp',
