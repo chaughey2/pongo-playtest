@@ -2,10 +2,17 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha31';
+const cacheName = prefix + '0.3.0-alpha32';
 const home = new URL('index.html', scope).href;
 const assets = [
   'index.html',
+  'gang-art/bacon-lights.png',
+  'gang-art/rebelz-fire.webp',
+  'gang-art/warriors-bat.png',
+  'gang-art/warriors-crowbar.png',
+  'gang-art/warriors-gun.png',
+  'gang-art/warriors-knuckles.png',
+
   'gang-art/Bjax.webp',
   'gang-art/Goose.webp',
   'gang-art/Pongo_Warriors_logo.webp',
