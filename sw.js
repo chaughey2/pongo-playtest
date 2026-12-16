@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha41';
+const cacheName = prefix + '0.3.0-alpha42';
 const home = new URL('index.html', scope).href;
 const assets = [
   'gang-art/Tarah.jpeg',
