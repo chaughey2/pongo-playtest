@@ -2,9 +2,13 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha38';
+const cacheName = prefix + '0.3.0-alpha39';
 const home = new URL('index.html', scope).href;
 const assets = [
+  'gang-art/B1.webp',
+  'gang-art/B2.webp',
+  'gang-art/B3.webp',
+
   'gang-art/boyz-collage.svg',
   'gang-art/hustlers-diamond-blue.png',
   'gang-art/hustlers-diamond-green.png',
