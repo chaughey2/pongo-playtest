@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha50';
+const cacheName = prefix + '0.3.0-alpha51';
 const home = new URL('index.html', scope).href;
 const assets = [
   'gang-art/intro-classic-six.png',
