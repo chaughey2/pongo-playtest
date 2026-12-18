@@ -2,9 +2,11 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha51';
+const cacheName = prefix + '0.3.0-alpha52';
 const home = new URL('index.html', scope).href;
 const assets = [
+  'blitz.js',
+  'blitz-worker.js',
   'gang-art/intro-classic-six.png',
   'gang-art/intro-syndicate.webp',
   'gang-art/intro-pongodhead.webp',
