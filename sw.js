@@ -2,11 +2,12 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha58';
+const cacheName = prefix + '0.3.0-alpha59';
 const home = new URL('index.html', scope).href;
 const assets = [
   'gang-art/PAU_purified.webp',
   'gang-art/PAU_main_logo.png',
+  'gang-art/PAU_main_logo.webp',
   'gang-art/PAU_purified_phrase.jpg',
   'blitz.js',
   'blitz-worker.js',
