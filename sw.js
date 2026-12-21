@@ -2,7 +2,7 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha80';
+const cacheName = prefix + '0.3.0-alpha81';
 const home = new URL('index.html', scope).href;
 const assets = [
   'gang-art/PAU_purified.webp',
@@ -114,6 +114,10 @@ const assets = [
   'audio/loop6.wav',
   'audio/loop7.m4a',
   'audio/victory.wav',
+  'audio/pau_encounter.m4a',
+  'audio/pau_encounter_final.m4a',
+  'audio/e3_encounter.m4a',
+
   'portraits/A.jpg',
   'portraits/2.jpg',
   'portraits/3.jpg',
