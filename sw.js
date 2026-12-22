@@ -2,9 +2,10 @@
 
 const scope = self.registration.scope;
 const prefix = 'pongo-mobile:' + scope + ':';
-const cacheName = prefix + '0.3.0-alpha89';
+const cacheName = prefix + '0.3.0-alpha91';
 const home = new URL('index.html', scope).href;
 const assets = [
+  'gang-art/blitz_association_badge.png',
   'gang-art/blitz_qf.webp',
   'gang-art/blitz_wordmark.svg',
   'blitz-archives.js',
